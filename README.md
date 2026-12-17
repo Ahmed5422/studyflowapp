@@ -2,7 +2,7 @@
 ### The AI-Powered Academic Workspace for University Students
 
 [![Platform](https://img.shields.io/badge/Platform-Windows_10_%2F_11_(64--bit)-0078D6?style=flat&logo=windows)](https://github.com/Ahmed5422/studyflowapp/releases)
-[![Version](https://img.shields.io/badge/Release-v0.1.0-blue.svg)](https://github.com/Ahmed5422/studyflowapp/releases)
+[![Version](https://img.shields.io/badge/Release-v0.2.0-blue.svg)](https://github.com/Ahmed5422/studyflowapp/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25_Local--First-emerald.svg)](#privacy--local-first-architecture)
 
@@ -12,7 +12,17 @@
 
 | Package Type | Download Link | Description |
 | :--- | :--- | :--- |
-| **Windows Setup Installer** *(Recommended)* | [**Download StudyFlow-v0.1.0-Windows-Setup.exe**](https://github.com/Ahmed5422/studyflowapp/releases/download/v0.1.0/StudyFlow-v0.1.0-Windows-Setup.exe) | 1-click installer with desktop shortcut, Windows start menu integration, and native `.pdf` / `.pptx` file associations. |
+| **Windows Setup Installer (v0.2.0, 117.2 MB)** *(Recommended)* | [**Download StudyFlow-v0.2.0-Windows-Setup.exe**](https://github.com/Ahmed5422/studyflowapp/releases/download/v0.2.0/StudyFlow-v0.2.0-Windows-Setup.exe) | 1-click installer with desktop shortcut, Windows start menu integration, and native `.pdf` / `.pptx` file associations. Upgrades existing `v0.1.0` installs in place while preserving your notes, tabs, and API keys. |
+
+---
+
+## ✨ What's New in v0.2.0
+
+- **🎓 Practical Exam Mode & Self-Test Grid**: Automatically skips blank/graphic-only slides to save tokens, extracts disease/structure topics per slide via AI, loads categorized clinical images behind the slide with **Hide Tags** self-test mode, and opens a keyboard-navigable (`←` / `→`) lightbox viewer.
+- **🖼️ Instant Web Image Search (`I`)**: Select any term and press `I` (or click **Show Images**) to browse a relevance-filtered visual gallery directly inside StudyFlow.
+- **🪟 Multi-Window AI Popups & Clean Explain Sessions**: Open multiple floating AI popups side-by-side simultaneously without overwriting or carrying stale follow-up threads.
+- **⚙️ Editable AI Prompts**: Customize every AI system prompt (including Explain Slide and Practical Exam extraction) directly inside Settings.
+- **✍️ Precision PDF Selection & AI Reliability**: Upgraded `EndOfContent` PDF text-layer selection, OpenRouter reasoning-token headroom, fast non-thinking Gemini slide extraction (`thinkingBudget: 0`), `<think>` tag cleanup, and automatic GitHub Releases fallback update checks.
 
 ---
 
@@ -63,8 +73,11 @@ Ordinary PDF viewers were built for office memos. **StudyFlow was built specific
 To verify the integrity of your download:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\StudyFlow-v0.1.0-Windows-Setup.exe
+Get-FileHash -Algorithm SHA256 .\StudyFlow-v0.2.0-Windows-Setup.exe
 ```
+
+Expected SHA-256 (`StudyFlow-v0.2.0-Windows-Setup.exe`):
+`25e0e34e4814935d047c57285a6f85e7711e34eb95286995be8ba12b86270ede`
 
 ---
 
